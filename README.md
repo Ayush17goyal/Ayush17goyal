@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://github.com/Ayush17goyal">GitHub Profile</a>
+<a href="https://github.com/Ayush17goyal">GitHub Profile</a>&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/Ayush17goyal?tab=followers">Followers</a>
 <strong>B.Tech Computer Science</strong>
 <strong>N-CYPHER Automations</strong>
@@ -23,11 +23,11 @@
 
 ## Introduction
 
-I'm **Ayush Goyal** — Founder & CEO at **N-CYPHER Automations** | Full Stack Developer | AI & Agentic Systems Engineer | Cybersecurity Learner.
+I'm **Ayush Goyal** — Co-founder of **AGEN-X** | Full Stack Developer | AI & Agentic Systems Engineer | Cybersecurity Learner.
 
 I'm a Computer Science undergraduate at **Amity University, Noida**, passionate about building AI-powered products that solve real business problems.
 
-As the Founder & CEO of **N-CYPHER Automations**, I design and develop intelligent automation systems, AI agents, custom web applications, and workflow solutions that help businesses operate more efficiently and scale faster.
+As a Co-founder of **AGEN-X**, I design and develop intelligent automation systems, AI agents, custom web applications, and workflow solutions that help businesses operate more efficiently and scale faster.
 
 My expertise spans Full Stack Development, Large Language Models (LLMs), Agentic AI, workflow automation, cloud technologies, data analytics, and cybersecurity. I enjoy turning complex ideas into practical, production-ready software with a strong focus on performance, scalability, and user experience.
 
@@ -226,8 +226,9 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 <br/>
 
 
-**Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Founder @ N-CYPHER Automations
+**Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Co-founder @ AGEN-X
 
 </div>
+
 
 
