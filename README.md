@@ -87,45 +87,33 @@ I'm continuously exploring emerging technologies and building solutions that bri
 
 ## Tech Stack
 
+
+
 <img src="robot.svg?v=2" alt="N-CYPHER AI Robot" width="300" align="right"/>
 
 **Languages**
 <p>
-<strong>Python</strong> 
-<strong>JavaScript</strong> 
-<strong>TypeScript</strong> 
-<strong>Java</strong> 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Python</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="" width="20" height="20" align="middle"/> <strong>JavaScript</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="" width="20" height="20" align="middle"/> <strong>TypeScript</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Java</strong>
 </p>
 
 **Frontend & Mobile**
 <p>
-<strong>React</strong> 
-<strong>Next.js</strong> 
-<strong>Flutter</strong> 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="" width="20" height="20" align="middle"/> <strong>React</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Next.js</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Flutter</strong>
 </p>
 
 **Backend & Database**
 <p>
-<strong>Node.js</strong> 
-<strong>Supabase</strong> 
-<strong>PostgreSQL</strong> 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Node.js</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Supabase</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="" width="20" height="20" align="middle"/> <strong>PostgreSQL</strong>
 </p>
 
 **AI / ML**
 <p>
-<strong>OpenAI</strong> 
-<strong>Gemini</strong> 
-<strong>TensorFlow</strong> 
-<strong>PyTorch</strong> 
+<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/openai-icon.svg" alt="" width="20" height="20" align="middle"/> <strong>OpenAI</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google-gemini.svg" alt="" width="20" height="20" align="middle"/> <strong>Gemini</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="" width="20" height="20" align="middle"/> <strong>TensorFlow</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="" width="20" height="20" align="middle"/> <strong>PyTorch</strong>
 </p>
 
 **Data & Tools**
 <p>
-<strong>Power BI</strong> 
-<strong>Excel</strong> 
-<strong>Docker</strong> 
-<strong>Git</strong> 
-<strong>GitHub</strong> 
+<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/microsoft-power-bi.svg" alt="" width="20" height="20" align="middle"/> <strong>Power BI</strong>&nbsp;&nbsp;&nbsp;📗 <strong>Excel</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Docker</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="" width="20" height="20" align="middle"/> <strong>Git</strong>&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="" width="20" height="20" align="middle"/> <strong>GitHub</strong>
 </p>
 
 ## Published Work
@@ -241,4 +229,5 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 **Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Founder @ N-CYPHER Automations
 
 </div>
+
 
