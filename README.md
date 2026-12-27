@@ -8,10 +8,10 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ayush17goyal&style=for-the-badge&color=8B5CF6&labelColor=05060B&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Ayush17goyal?style=for-the-badge&color=22D3EE&labelColor=05060B&label=FOLLOWERS" alt="Followers"/>
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-8B5CF6?style=for-the-badge&labelColor=05060B" alt="B.Tech Computer Science"/>
-<img src="https://img.shields.io/badge/N--CYPHER-Automations-22D3EE?style=for-the-badge&labelColor=05060B" alt="N-CYPHER Automations"/>
+<a href="https://github.com/Ayush17goyal">GitHub Profile</a>
+<a href="https://github.com/Ayush17goyal?tab=followers">Followers</a>
+<strong>B.Tech Computer Science</strong>
+<strong>N-CYPHER Automations</strong>
 
 </div>
 
@@ -72,17 +72,17 @@ I'm continuously exploring emerging technologies and building solutions that bri
 ## Research & Interest Domains
 
 <p>
-<img src="https://img.shields.io/badge/-Agentic%20AI-12162A?style=flat-square&labelColor=12162A&color=8B5CF6"/>
-<img src="https://img.shields.io/badge/-Large%20Language%20Models-12162A?style=flat-square&labelColor=12162A&color=22D3EE"/>
-<img src="https://img.shields.io/badge/-Cybersecurity-12162A?style=flat-square&labelColor=12162A&color=8B5CF6"/>
-<img src="https://img.shields.io/badge/-AI%20Automation-12162A?style=flat-square&labelColor=12162A&color=22D3EE"/>
-<img src="https://img.shields.io/badge/-Data%20Analytics-12162A?style=flat-square&labelColor=12162A&color=8B5CF6"/>
+<strong>Agentic AI</strong> 
+<strong>Large Language Models</strong> 
+<strong>Cybersecurity</strong> 
+<strong>AI Automation</strong> 
+<strong>Data Analytics</strong> 
 <br/>
-<img src="https://img.shields.io/badge/-Full%20Stack%20Development-12162A?style=flat-square&labelColor=12162A&color=22D3EE"/>
-<img src="https://img.shields.io/badge/-LegalTech-12162A?style=flat-square&labelColor=12162A&color=8B5CF6"/>
-<img src="https://img.shields.io/badge/-Workflow%20Automation-12162A?style=flat-square&labelColor=12162A&color=22D3EE"/>
-<img src="https://img.shields.io/badge/-Voice%20AI-12162A?style=flat-square&labelColor=12162A&color=8B5CF6"/>
-<img src="https://img.shields.io/badge/-Digital%20Growth-12162A?style=flat-square&labelColor=12162A&color=22D3EE"/>
+<strong>Full Stack Development</strong> 
+<strong>LegalTech</strong> 
+<strong>Workflow Automation</strong> 
+<strong>Voice AI</strong> 
+<strong>Digital Growth</strong> 
 </p>
 
 ## Tech Stack
@@ -91,41 +91,41 @@ I'm continuously exploring emerging technologies and building solutions that bri
 
 **Languages**
 <p>
-<img src="https://img.shields.io/badge/Python-05060B?style=for-the-badge&logo=python&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/JavaScript-05060B?style=for-the-badge&logo=javascript&logoColor=F1C40F"/>
-<img src="https://img.shields.io/badge/TypeScript-05060B?style=for-the-badge&logo=typescript&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Java-05060B?style=for-the-badge&logo=openjdk&logoColor=22D3EE"/>
+<strong>Python</strong> 
+<strong>JavaScript</strong> 
+<strong>TypeScript</strong> 
+<strong>Java</strong> 
 </p>
 
 **Frontend & Mobile**
 <p>
-<img src="https://img.shields.io/badge/React-05060B?style=for-the-badge&logo=react&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Next.js-05060B?style=for-the-badge&logo=nextdotjs&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Flutter-05060B?style=for-the-badge&logo=flutter&logoColor=22D3EE"/>
+<strong>React</strong> 
+<strong>Next.js</strong> 
+<strong>Flutter</strong> 
 </p>
 
 **Backend & Database**
 <p>
-<img src="https://img.shields.io/badge/Node.js-05060B?style=for-the-badge&logo=nodedotjs&logoColor=34D399"/>
-<img src="https://img.shields.io/badge/Supabase-05060B?style=for-the-badge&logo=supabase&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/PostgreSQL-05060B?style=for-the-badge&logo=postgresql&logoColor=8B5CF6"/>
+<strong>Node.js</strong> 
+<strong>Supabase</strong> 
+<strong>PostgreSQL</strong> 
 </p>
 
 **AI / ML**
 <p>
-<img src="https://img.shields.io/badge/OpenAI-05060B?style=for-the-badge&logo=openai&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Gemini-05060B?style=for-the-badge&logo=google&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/TensorFlow-05060B?style=for-the-badge&logo=tensorflow&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/PyTorch-05060B?style=for-the-badge&logo=pytorch&logoColor=8B5CF6"/>
+<strong>OpenAI</strong> 
+<strong>Gemini</strong> 
+<strong>TensorFlow</strong> 
+<strong>PyTorch</strong> 
 </p>
 
 **Data & Tools**
 <p>
-<img src="https://img.shields.io/badge/Power%20BI-05060B?style=for-the-badge&logo=powerbi&logoColor=F1C40F"/>
-<img src="https://img.shields.io/badge/Excel-05060B?style=for-the-badge&logo=microsoftexcel&logoColor=34D399"/>
-<img src="https://img.shields.io/badge/Docker-05060B?style=for-the-badge&logo=docker&logoColor=22D3EE"/>
-<img src="https://img.shields.io/badge/Git-05060B?style=for-the-badge&logo=git&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/GitHub-05060B?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+<strong>Power BI</strong> 
+<strong>Excel</strong> 
+<strong>Docker</strong> 
+<strong>Git</strong> 
+<strong>GitHub</strong> 
 </p>
 
 ## Published Work
@@ -140,7 +140,7 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 > *Provides practical insights for students, entrepreneurs, professionals, and business leaders navigating the AI-driven future.*
 
-<a href="https://www.amazon.in/s?k=N-CYPHER+Ayush+Goyal"><img src="https://img.shields.io/badge/Available%20on-Amazon-FF9900?style=for-the-badge&logo=amazon&logoColor=white&labelColor=05060B" alt="Available on Amazon"/></a>
+<a href="https://www.amazon.in/s?k=N-CYPHER+Ayush+Goyal"><strong>Available on Amazon</strong></a>
 
 </td>
 <td width="28%" align="center" valign="top">
@@ -155,8 +155,8 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 ### 💼 Web Developer Intern — Charioteer Blockchain & AI Solutions
 
-<img src="https://img.shields.io/badge/Role-Web%20Developer%20Intern-22D3EE?style=for-the-badge&labelColor=05060B"/>
-<img src="https://img.shields.io/badge/Domain-Blockchain%20%26%20AI-8B5CF6?style=for-the-badge&labelColor=05060B"/>
+<strong>Role · Web Developer Intern</strong> 
+<strong>Domain · Blockchain &amp; AI</strong> 
 
 - Developed and maintained responsive web applications using modern web technologies
 - Worked with **Microsoft Azure** services for application deployment, cloud infrastructure, and resource management
@@ -212,7 +212,7 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 ## Streak Stats
 
-<img src="https://streak-stats.demolab.com?user=Ayush17goyal&theme=tokyonight-duo&hide_border=true&background=05060B&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=9AA1BE&dates=5D6484&stroke=8B5CF630" alt="GitHub Streak Stats" width="100%"/>
+[View contribution activity on GitHub](https://github.com/Ayush17goyal?tab=overview)
 
 ## GitHub Snake
 
@@ -222,10 +222,10 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 <div align="center">
 
-<a href="mailto:ayushgoyal9373@gmail.com"><img src="https://img.shields.io/badge/Email-05060B?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/></a>
-<a href="https://github.com/Ayush17goyal"><img src="https://img.shields.io/badge/GitHub-05060B?style=for-the-badge&logo=github&logoColor=8B5CF6" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/ayushgoyal-ai"><img src="https://img.shields.io/badge/LinkedIn-05060B?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
-<a href="https://portfolio-ayushgoyal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-05060B?style=for-the-badge&logo=vercel&logoColor=8B5CF6" alt="Portfolio"/></a>
+<a href="mailto:ayushgoyal9373@gmail.com"><strong>Email</strong></a>
+<a href="https://github.com/Ayush17goyal"><strong>GitHub</strong></a>
+<a href="https://www.linkedin.com/in/ayushgoyal-ai"><strong>LinkedIn</strong></a>
+<a href="https://portfolio-ayushgoyal.vercel.app"><strong>Portfolio</strong></a>
 
 </div>
 
@@ -237,8 +237,8 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ayush17goyal&style=flat-square&color=05060B" width="1" height="1" alt=""/>
 
 **Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Founder @ N-CYPHER Automations
 
 </div>
+
