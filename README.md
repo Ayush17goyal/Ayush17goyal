@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=1">
+  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=2">
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=1">
-  <img src="banner.svg?v=1" alt="Ayush Goyal — Full Stack Developer · Cybersecurity Learner · Data Analyst with AI" width="100%">
+  <img src="banner.svg?v=2" alt="Ayush Goyal — Full Stack Developer · Cybersecurity Learner · Data Analyst with AI" width="100%">
 </picture>
 
 <br/>
@@ -128,7 +128,7 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 > *Provides practical insights for students, entrepreneurs, professionals, and business leaders navigating the AI-driven future.*
 
-<a href="https://www.amazon.in/s?k=N-CYPHER+Ayush+Goyal"><strong>Available on Amazon</strong></a>
+<a href="https://www.amazon.com/dp/B0H3JZ7QHQ"><strong>Available on Amazon</strong></a>
 
 </td>
 <td width="28%" align="center" valign="top">
@@ -229,6 +229,7 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 **Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Co-founder @ AGEN-X
 
 </div>
+
 
 
 
