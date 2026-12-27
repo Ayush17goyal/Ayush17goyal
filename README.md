@@ -200,6 +200,8 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 ## Streak Stats
 
+<a href="https://github.com/Ayush17goyal?tab=overview"><img src="streak-card.svg" alt="Longest contribution streak: 5 days (snapshot)" width="520"/></a>
+
 [View contribution activity on GitHub](https://github.com/Ayush17goyal?tab=overview)
 
 ## GitHub Snake
@@ -210,9 +212,9 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 <div align="center">
 
-<a href="mailto:ayushgoyal9373@gmail.com"><strong>Email</strong></a>
-<a href="https://github.com/Ayush17goyal"><strong>GitHub</strong></a>
-<a href="https://www.linkedin.com/in/ayushgoyal-ai"><strong>LinkedIn</strong></a>
+<a href="mailto:ayushgoyal9373@gmail.com"><strong>Email</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Ayush17goyal"><strong>GitHub</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/ayushgoyal-ai"><strong>LinkedIn</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://portfolio-ayushgoyal.vercel.app"><strong>Portfolio</strong></a>
 
 </div>
@@ -229,6 +231,7 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 **Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Co-founder @ AGEN-X
 
 </div>
+
 
 
 
