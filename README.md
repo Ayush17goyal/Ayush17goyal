@@ -11,7 +11,7 @@
 <a href="https://github.com/Ayush17goyal">GitHub Profile</a>&nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="https://github.com/Ayush17goyal?tab=followers">Followers</a>
 <strong>B.Tech Computer Science</strong>
-<strong>N-CYPHER Automations</strong>
+<strong>AGEN-X</strong>
 
 </div>
 
@@ -38,7 +38,7 @@ I'm continuously exploring emerging technologies and building solutions that bri
 </td>
 <td width="28%" align="center" valign="top">
 
-<img src="lanyard.svg?v=1" alt="Ayush Goyal — N-CYPHER AI Lab access badge" width="210">
+<img src="lanyard.svg?v=1" alt="Ayush Goyal — AGEN-X AI Lab access badge" width="210">
 
 </td>
 </tr>
@@ -89,7 +89,7 @@ I'm continuously exploring emerging technologies and building solutions that bri
 
 
 
-<img src="robot.svg?v=2" alt="N-CYPHER AI Robot" width="300" align="right"/>
+<img src="robot.svg?v=2" alt="AGEN-X AI Robot" width="300" align="right"/>
 
 **Languages**
 <p>
@@ -158,11 +158,11 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 
 | Project | Description |
 |---|---|
-| **N-CYPHER Finance Dashboard** | Personal finance dashboard built for N-CYPHER to track, visualize, and manage business expenses. |
+| **AGEN-X Finance Dashboard** | Personal finance dashboard built for AGEN-X to track, visualize, and manage business expenses. |
 | **IPL Live Analytics Dashboard** | Real-time analytics dashboard powered by IPL dataset with interactive Power BI visualizations. |
 | **AI Finance Agent** | Autonomous AI agent that handles personal finance operations, calculations, and management end-to-end. |
 | **LEGATRIXON** | AI-powered Legal Research Platform with intelligent document analysis and legal insight generation. |
-| **N-CYPHER Automations** | AI automation agency platform offering agentic AI systems, lead generation, and workflow automation. |
+| **AGEN-X** | AI automation agency platform offering agentic AI systems, lead generation, and workflow automation. |
 | **AI Voice Support Agent** | Personal AI voice agent built with ElevenLabs for intelligent, human-like voice interactions. |
 | **Document Intelligence System** | AI-powered system for automated document analysis, extraction, and structured data retrieval. |
 
@@ -229,6 +229,7 @@ Author of **"N-CYPHER: The Future of AI Automation and Intelligent Ecosystems"**
 **Ayush Goyal** · Full Stack Developer · Cybersecurity Learner · Data Analyst with AI · Co-founder @ AGEN-X
 
 </div>
+
 
 
 

@@ -71,12 +71,12 @@
 <circle cx="50" cy="41" r="5.5" fill="#FF5F57" opacity="0.9"/>
 <circle cx="70" cy="41" r="5.5" fill="#FFBD2E" opacity="0.9"/>
 <circle cx="90" cy="41" r="5.5" fill="#28C840" opacity="0.9"/>
-<text x="228" y="46" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="#7B819C">N-CYPHER TERMINAL v2.4.1</text>
+<text x="228" y="46" text-anchor="middle" font-family="'Courier New',monospace" font-size="10" fill="#7B819C">AGEN-X TERMINAL v2.4.1</text>
 <text x="46" y="86" font-family="'Courier New',monospace" font-size="12.5" fill="#0891B2" class="ltl1">&gt;_ BOOT SEQUENCE INITIATED...</text>
 <text x="46" y="110" font-family="'Courier New',monospace" font-size="12.5" fill="#6D28D9" class="ltl2">&gt;_ LOADING: AYUSH.GOYAL</text>
 <text x="46" y="134" font-family="'Courier New',monospace" font-size="12.5" fill="#059669" class="ltl3">&gt;_ STATUS: [ OPERATIONAL ]</text>
 <text x="46" y="158" font-family="'Courier New',monospace" font-size="12.5" fill="#0891B2" class="ltl4">&gt;_ MODE: FULL-STACK + AI + SEC</text>
-<text x="46" y="182" font-family="'Courier New',monospace" font-size="12.5" fill="#6D28D9" class="ltl5">&gt;_ AGENCY: N-CYPHER AUTOMATIONS</text>
+<text x="46" y="182" font-family="'Courier New',monospace" font-size="12.5" fill="#6D28D9" class="ltl5">&gt;_ AGENCY: AGEN-X AUTOMATIONS</text>
 <text x="46" y="206" font-family="'Courier New',monospace" font-size="13" fill="#12131F" class="lcur">█</text>
 <rect x="36" y="212" width="382" height="38" rx="7" fill="#E8EAFF90"/>
 <circle cx="56" cy="231" r="5.5" fill="#059669" class="lsd"/>
@@ -93,7 +93,7 @@
 <text x="878" y="208" text-anchor="middle" font-family="'Segoe UI',ui-sans-serif,system-ui,sans-serif" font-size="18" fill="#6D28D9" letter-spacing="4" class="lr2">CYBERSECURITY LEARNER</text>
 <text x="878" y="208" text-anchor="middle" font-family="'Segoe UI',ui-sans-serif,system-ui,sans-serif" font-size="18" fill="#0891B2" letter-spacing="4" class="lr3">DATA ANALYST WITH AI</text>
 <text x="878" y="208" text-anchor="middle" font-family="'Segoe UI',ui-sans-serif,system-ui,sans-serif" font-size="18" fill="#6D28D9" letter-spacing="4" class="lr4">AGENTIC AI BUILDER</text>
-<text x="878" y="208" text-anchor="middle" font-family="'Segoe UI',ui-sans-serif,system-ui,sans-serif" font-size="18" fill="#0891B2" letter-spacing="4" class="lr5">N-CYPHER AUTOMATIONS</text>
+<text x="878" y="208" text-anchor="middle" font-family="'Segoe UI',ui-sans-serif,system-ui,sans-serif" font-size="18" fill="#0891B2" letter-spacing="4" class="lr5">AGEN-X AUTOMATIONS</text>
 <!-- Tags -->
 <g class="ltag">
   <rect x="522" y="232" width="132" height="24" rx="12" fill="#6D28D915" stroke="#6D28D935"/>
@@ -124,3 +124,4 @@
 </g>
 </g>
 </svg>
+
